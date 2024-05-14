@@ -5,29 +5,29 @@
      - Roles
      - Enfoque
      - Objetivos
-     - Comparacion
+     - Comparación
 - 2. Herramientas 
 - 3. Metodología
      - a. Selección de Topologías
      - b. Conexión de Dispositivos
      - c. Configuración y verificación del funcionamiento de la topología 
 - 4. Preguntas diseño estructurado
-- 5. Resultado y Analisis
+- 5. Resultado y Análisis
 - 6. Retos
 - 7. Conclusiones, recomendaciones y referencias
 
 ## Roles
 
 1. Rosario: Configuración de VLANs y Subredes
-2. Juan Camilo: Desarrollo web y servidores
-3. Natalia: Tabla de direccionamiento para la topología
+2. Juan Camilo: Documentación
+3. Natalia: Tabla de direccionamiento para la topología, Desarrollo web y servidores
 
 ## Introducción
 Se plantea profundizar en los conceptos clave relacionados con redes LAN, WLAN, VLAN, IPv4 y Subneteo, así como en la construcción y configuración de redes de área Campus, la interconexión WAN e IPv4 en entornos emulados en Packet Tracer. Se abordará también la configuración de servicios esenciales como DHCP y DNS, junto con el análisis del flujo de datos de diversos servicios a través de la red. Este estudio proporcionará una comprensión detallada y práctica de los fundamentos y operaciones de las redes informáticas, con aplicaciones concretas en la configuración y gestión de infraestructuras de red.
 
 ### Objetivos:
 * Afianzar los conceptos relacionados con redes LAN, WLAN, VLAN, IPv4 y Subneteo.
-* Construir y configurar redesde área Campus, basadas en tecnologías LAN y WLAN, interconexión WAN e IPv4 en la sala de redes emulada en Packet Tracer.
+* Construir y configurar redes dé área Campus, basadas en tecnologías LAN y WLAN, interconexión WAN e IPv4 en la sala de redes emulada en Packet Tracer.
 * Configurar el servicio de gestión dinámica de direcciones IP basado en DHCP.
 * Configurar el servicio de espacio de nombres de dominio basado en DNS.
 * Simular y analizar el flujo de datos de los diferentes servicios a través de la red en Packet Tracer.
