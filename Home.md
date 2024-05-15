@@ -79,7 +79,7 @@ Se utilizan enlaces troncales 802.1q en algunos puertos para permitir el paso de
 
 
 c.
-Funciona el NAT para la red hospital
+#Funciona el NAT para la red hospital
 ![WhatsApp Image 2024-05-14 at 8 04 30 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/e4f5e1d5-792e-4723-bcf1-1918c1e0c182)
 
 ![WhatsApp Image 2024-05-14 at 8 04 31 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/04c311ab-7a4a-482e-9cb3-7ce69eed4d57)
