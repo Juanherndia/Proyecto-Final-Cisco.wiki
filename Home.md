@@ -53,9 +53,40 @@ a. La topología del proyecto se centra en IPv4 debido a su amplia compatibilida
 
 
 b.
+##El proyecto fue configurado de la siguiente forma: 
+
+#Configuración de la red doméstica:
+El Home Gateway0 se conecta al ISP_MOVIS a través del puerto Fa0/0.
+Se asigna al Home Gateway0 la dirección IP 200.190.3.2 con máscara de subred 255.255.255.0, con 200.190.3.1 como su Default Gateway.
+Los dispositivos de la red doméstica se conectan al Home Gateway0 y reciben direcciones IP privadas dentro del rango 192.171.0.0/24.
+
+#Configuración de la red del hospital:
+Se configuran VLANs en los switches SW1 y SW2 para segmentar la red del hospital.
+Los dispositivos del hospital se conectan a los switches en las VLANs correspondientes, como VLAN 20, VLAN 50, VLAN 55, etc.
+Se asignan direcciones IP a los dispositivos según la VLAN a la que pertenecen, utilizando la información proporcionada en la tabla de enrutamiento.
+
+#Conexión de los servidores:
+Los servidores se conectan al switch SW0 en la LAN de servidores.
+Cada servidor recibe una dirección IP dentro del rango 209.174.54.0/24, con 209.174.54.1 como Default Gateway.
+
+#Interconexión de las redes:
+Se establecen conexiones entre los routers y los ISP para proporcionar acceso a Internet.
+Cada enlace entre los routers y los ISP tiene una dirección IP asignada de acuerdo con la información proporcionada en la tabla de enrutamiento.
+
+#Configuración de los puertos y VLANs:
+Se configuran los puertos de los switches para asignarlos a las VLANs correspondientes, como VLAN 20, VLAN 50, etc.
+Se utilizan enlaces troncales 802.1q en algunos puertos para permitir el paso de varias VLANs a través de un solo enlace físico.
+
 
 c.
 
+![WhatsApp Image 2024-05-14 at 8 04 30 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/e4f5e1d5-792e-4723-bcf1-1918c1e0c182)
+![WhatsApp Image 2024-05-14 at 8 04 31 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/04c311ab-7a4a-482e-9cb3-7ce69eed4d57)
+![WhatsApp Image 2024-05-14 at 8 04 31 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/8c3d0e47-4a9b-41dc-a37b-5975aafefde2)
+![WhatsApp Image 2024-05-14 at 8 04 31 PM (2)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/7fdb1d64-5f52-4564-8e0e-7f03191ef6f0)
+![WhatsApp Image 2024-05-14 at 8 04 32 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/5f881259-11f1-4954-8618-edf0866364a6)
+![WhatsApp Image 2024-05-14 at 8 04 32 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/a089a6ec-20bc-4c34-9a0d-e67c899fa25e)
+![WhatsApp Image 2024-05-14 at 8 04 30 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/50544398-23fc-42ba-8680-d7435ee405a3)
 
 ## Preguntas diseño estructurado
 
