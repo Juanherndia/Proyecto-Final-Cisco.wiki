@@ -47,10 +47,9 @@ Se utilizó el software Cisco Packet Tracer para diseñar y simular conexiones a
 
 ## Metodología
 
-a.
+a. La topología del proyecto se centra en IPv4 debido a su amplia compatibilidad, facilidad de configuración y interoperabilidad con la infraestructura de red existente. IPv4, como el protocolo de red más utilizado, ofrece un espacio de direccionamiento adecuado y una amplia adopción en una variedad de dispositivos y sistemas. Esto simplifica la implementación y gestión de la red, garantizando una comunicación eficiente y confiable entre los dispositivos en toda la topología del proyecto.
 ### Topología
-![Captura de pantalla 2024-05-04 140132](https://github.com/Juanherndia/Lab_Cisco/assets/145281367/2a366623-1370-4154-9b3a-7c0ed8b872e1)
-
+![topologia](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/5847ccb7-2399-4fed-8d41-c7b7ebddf473)
 
 
 b.
