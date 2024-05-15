@@ -23,20 +23,23 @@
 3. Natalia: Tabla de direccionamiento para la topología, Desarrollo web y servidores
 
 ## Introducción
-Se plantea profundizar en los conceptos clave relacionados con redes LAN, WLAN, VLAN, IPv4 y Subneteo, así como en la construcción y configuración de redes de área Campus, la interconexión WAN e IPv4 en entornos emulados en Packet Tracer. Se abordará también la configuración de servicios esenciales como DHCP y DNS, junto con el análisis del flujo de datos de diversos servicios a través de la red. Este estudio proporcionará una comprensión detallada y práctica de los fundamentos y operaciones de las redes informáticas, con aplicaciones concretas en la configuración y gestión de infraestructuras de red.
+Este proyecto se enfoca en ampliar el conocimiento sobre los conceptos fundamentales de las redes LAN, WLAN, VLAN, IPv4 y Subneteo, así como en la creación y configuración de redes de área Campus y la interconexión WAN e IPv4 en entornos simulados mediante Packet Tracer. Se explorará detalladamente la configuración de servicios esenciales como DHCP y DNS, además del análisis del flujo de datos de diversos servicios a lo largo de la red. Este estudio proporcionará una comprensión práctica y detallada de los principios y operaciones de las redes informáticas, con aplicaciones específicas en la configuración y gestión de infraestructuras de red. Con este enfoque, los estudiantes podrán integrar y aplicar de manera efectiva los conocimientos adquiridos en la asignatura para diseñar y gestionar redes complejas en entornos simulados.
 
 ### Objetivos:
-* Afianzar los conceptos relacionados con redes LAN, WLAN, VLAN, IPv4 y Subneteo.
-* Construir y configurar redes dé área Campus, basadas en tecnologías LAN y WLAN, interconexión WAN e IPv4 en la sala de redes emulada en Packet Tracer.
-* Configurar el servicio de gestión dinámica de direcciones IP basado en DHCP.
-* Configurar el servicio de espacio de nombres de dominio basado en DNS.
-* Simular y analizar el flujo de datos de los diferentes servicios a través de la red en Packet Tracer.
+* Desarrollar un esquema de direccionamiento IPv4 para una topología de red propuesta mediante un diseño estructurado de red.
+* Configurar y simular redes de área hogar, oficina y empresarial en Cisco Packet Tracer, utilizando tecnologías LAN y WLAN, así como la interconexión WAN e IPv4.
+* Implementar servicios de direccionamiento IPv4, como DHCP y DNS, para garantizar la conectividad y la resolución de nombres en la red.
+* Configurar servicios de enrutamiento, como EIGRP, para facilitar la comunicación entre redes IPv4 dentro de la topología.
+* Implementar el servicio de traducción de direcciones de red (NAT) para permitir la comunicación entre redes privadas y públicas.
+* Desarrollar y configurar un servicio de navegación basado en HTTP para el acceso a contenido web dentro de la red.
+* Implementar aplicaciones de seguimiento remoto de pacientes, utilizando sockets para la comunicación entre dispositivos y servidores.
+* Evaluar los resultados de la experimentación, plantear conclusiones utilizando el juicio de ingeniería y sustentar los resultados obtenidos, presentando documentación explicativa de la solución alcanzada.
 
-## Comparacion
+## Comparación
 
-* Los diseños de coneccion LAN
+* Los diseños de conexión LAN
 
-Cabe aclaraar que ambos diseños de conección LAN presentan características y consideraciones únicas que se evaluan en función de los requisitos específicos y las limitaciones del entorno que se trabaje o maneje. El diseño de conexión LAN tradicional, como se observa en el primer caso, utiliza un enfoque de red plana donde todos los dispositivos están conectados a través de un solo dominio de difusión. Este diseño es relativamente simple de implementar y administrar, pero puede resultar en congestión de la red y una seguridad reducida debido a la falta de segmentación. Por otro lado, el diseño de conexión LAN jerárquica, representado en el segundo caso, emplea una estructura en capas con switches de acceso, distribución y núcleo. Este enfoque segmenta la red en dominios de difusión más pequeños, lo que mejora el rendimiento, la escalabilidad y la seguridad al limitar el alcance de las transmisiones de difusión y proporcionar puntos de control de acceso más granulares. Sin embargo, este diseño puede ser más complejo de configurar y mantener, y puede requerir una inversión inicial más alta en hardware. En última instancia, la elección entre estos diseños dependerá de factores como el tamaño y la complejidad de la red, los requisitos de rendimiento y seguridad, así como los recursos disponibles para la implementación y gestión.
+Cabe aclarar que ambos diseños de conexión LAN presentan características y consideraciones únicas que se evalúan en función de los requisitos específicos y las limitaciones del entorno que se trabaje o maneje. El diseño de conexión LAN tradicional, como se observa en el primer caso, utiliza un enfoque de red plana donde todos los dispositivos están conectados a través de un solo dominio de difusión. Este diseño es relativamente simple de implementar y administrar, pero puede resultar en congestión de la red y una seguridad reducida debido a la falta de segmentación. Por otro lado, el diseño de conexión LAN jerárquica, representado en el segundo caso, emplea una estructura en capas con switches de acceso, distribución y núcleo. Este enfoque segmenta la red en dominios de difusión más pequeños, lo que mejora el rendimiento, la escalabilidad y la seguridad al limitar el alcance de las transmisiones de difusión y proporcionar puntos de control de acceso más granulares. Sin embargo, este diseño puede ser más complejo de configurar y mantener, y puede requerir una inversión inicial más alta en hardware. En última instancia, la elección entre estos diseños dependerá de factores como el tamaño y la complejidad de la red, los requisitos de rendimiento y seguridad, así como los recursos disponibles para la implementación y gestión.
 
 ## Herramientas:
 Se utilizó el software Cisco Packet Tracer para diseñar y simular conexiones alámbricas e inalámbricas.
