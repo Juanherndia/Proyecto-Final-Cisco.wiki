@@ -79,13 +79,19 @@ Se utilizan enlaces troncales 802.1q en algunos puertos para permitir el paso de
 
 
 c.
-
+Funciona el NAT para la red hospital
 ![WhatsApp Image 2024-05-14 at 8 04 30 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/e4f5e1d5-792e-4723-bcf1-1918c1e0c182)
+
 ![WhatsApp Image 2024-05-14 at 8 04 31 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/04c311ab-7a4a-482e-9cb3-7ce69eed4d57)
+
 ![WhatsApp Image 2024-05-14 at 8 04 31 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/8c3d0e47-4a9b-41dc-a37b-5975aafefde2)
+
 ![WhatsApp Image 2024-05-14 at 8 04 31 PM (2)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/7fdb1d64-5f52-4564-8e0e-7f03191ef6f0)
+
 ![WhatsApp Image 2024-05-14 at 8 04 32 PM](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/5f881259-11f1-4954-8618-edf0866364a6)
+
 ![WhatsApp Image 2024-05-14 at 8 04 32 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/a089a6ec-20bc-4c34-9a0d-e67c899fa25e)
+
 ![WhatsApp Image 2024-05-14 at 8 04 30 PM (1)](https://github.com/Juanherndia/Proyecto-Final-Cisco/assets/145281367/50544398-23fc-42ba-8680-d7435ee405a3)
 
 ## Preguntas diseño estructurado
